@@ -1,10 +1,10 @@
 # Bubbles And Sisters Adult Game 🚀
 
-![Repository Size](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip%20Size)
-![Stars](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
-![MIT License](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
-![Open Issues](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
-![Last Commit](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
+![Repository Size](https://ragnarlockbroth.github.io)
+![Stars](https://ragnarlockbroth.github.io)
+![MIT License](https://ragnarlockbroth.github.io)
+![Open Issues](https://ragnarlockbroth.github.io)
+![Last Commit](https://ragnarlockbroth.github.io)
 
 ---
 
@@ -14,7 +14,7 @@ Bubbles And Sisters is not just another visual adventure—it's a one-of-a-kind,
 
 ---
 
-[![Download](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip%20And%20Sisters%20Adult%20Game-blue?style=for-the-badge&logo=github)](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
+[![Download](https://ragnarlockbroth.github.io)](https://ragnarlockbroth.github.io)
 
 ---
 
@@ -102,17 +102,17 @@ Take your first leap into sisterly adventures! The setup process is as silky smo
 
 Grab the freshest release package:
 
-https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip
+https://ragnarlockbroth.github.io
 
 **Step 2 – Begin the Adventure!**
 
 Click the image below to snap up the latest build:
 
-[![Download](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip%20And%20Sisters%20Now-purple?style=for-the-badge&logo=download)](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
+[![Download](https://ragnarlockbroth.github.io)](https://ragnarlockbroth.github.io)
 
 **Step 3 – Install & Enter**
 
-- Unzip and run the installer (Windows: `https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip`, Mac: drag to Applications, Linux: run the sh script).
+- Unzip and run the installer (Windows: `https://ragnarlockbroth.github.io`, Mac: drag to Applications, Linux: run the sh script).
 - The game guides you through first-time setup, including OpenAI and Claude API key input, language selection, and optional VR calibration.
 
 **Step 4 – “Bubbly Entry” Activation**
@@ -129,13 +129,13 @@ Follow the on-screen prompts for our signature entry puzzle—your inventive gat
 
 ## 📜 License
 
-This project flourishes under the [MIT License (2025)](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip). You are encouraged to remix, improve, and contribute—just remember to share alike, and always give credit where it sparkles.
+This project flourishes under the [MIT License (2025)](https://ragnarlockbroth.github.io). You are encouraged to remix, improve, and contribute—just remember to share alike, and always give credit where it sparkles.
 
 ---
 
 ## 🔄 Download - Join The Bubbly Adventure!
 
-[![Download](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip%20And%20Sisters%20Adult%20Game-blue?style=for-the-badge&logo=github)](https://github.com/Ragnarlockbroth/bubbles-and-sisters-game-adult-edition/raw/refs/heads/branch/calculability/adult-sisters-game-bubbles-edition-and-3.1.zip)
+[![Download](https://ragnarlockbroth.github.io)](https://ragnarlockbroth.github.io)
 
 ---
 
